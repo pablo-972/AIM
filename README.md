@@ -1,8 +1,22 @@
-# AIM - AI Malware Analysis
+<p align="center">
+  <img src="docs/media/logo.svg" alt="AIM" width="140">
+</p>
+
+<h1 align="center">AIM - AI Malware Analysis</h1>
+
+<br>
 
 AIM is a modular malware analysis platform that combines traditional static, dynamic, and reverse engineering workflows with AI-assisted inference, enrichment, and report generation. It also incorporates an agentic reverse engineering component that autonomously assists analysts by exploring binaries, reasoning about program behavior, and orchestrating reverse engineering tasks.
 
 It is designed to help analysts process Windows malware samples in a repeatable way. Deterministic analysis tools collect evidence, AI components reason over selected outputs, and the reverse engineering agent autonomously explores and analyzes the binary. All analysis results are stored under a SHA-256-based analysis directory.
+
+<br>
+
+<p align="center">
+  <a href="docs/media/aim.mp4">
+    <img src="docs/media/aim.png" alt="AIM demo video" width="760">
+  </a>
+</p>
 
 ## What AIM Solves
 
