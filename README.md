@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/logo.svg" alt="AIM" width="140">
+  <img src="docs/media/logo-color.svg" alt="AIM" width="140">
 </p>
 
 <h1 align="center">AIM - AI Malware Analysis</h1>
@@ -15,6 +15,11 @@ It is designed to help analysts process Windows malware samples in a repeatable 
 <p align="center">
   <a href="docs/media/aim.mp4">
     <img src="docs/media/aim.png" alt="AIM demo video" width="760">
+  </a>
+  <br>
+  <br>
+  <a href="docs/media/aim.mp4">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20Watch%20the%20demo-EC4899?style=for-the-badge" alt="Watch the demo video">
   </a>
 </p>
 
