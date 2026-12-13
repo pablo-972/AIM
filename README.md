@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/logo-color.svg" alt="AIM" width="140">
+  <img src="docs/media/logo-color.svg" alt="AIM" width="100">
 </p>
 
 <h1 align="center">AIM - AI Malware Analysis</h1>
